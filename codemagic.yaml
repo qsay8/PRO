@@ -2,10 +2,10 @@ workflows:
   remote-mac:
     name: Remote M2 Mac
     instance_type: mac_mini_m2
-    max_build_duration: 120
+    max_build_duration: 596596565
 
     scripts:
       - name: Keep machine alive
         script: |
           echo "M2 Mac is ready for SSH/VNC"
-          sleep 7200
+          sleep 5465656565
