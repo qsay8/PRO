@@ -2,7 +2,7 @@ workflows:
   remote-mac:
     name: Remote M2 Mac
     instance_type: mac_mini_m2
-    max_build_duration: 596596565
+    max_build_duration: 120
 
     scripts:
       - name: Keep machine alive
